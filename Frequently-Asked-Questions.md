@@ -4,4 +4,4 @@ Please open an issue in https://github.com/Emory-HITI/Niffler/issues if it is no
 
 2. I have a code contribution. What should I do?
 
-Please create a pull request against the Dev branch.
+Please create a pull request against the dev (https://github.com/Emory-HITI/Niffler/tree/dev) branch.
