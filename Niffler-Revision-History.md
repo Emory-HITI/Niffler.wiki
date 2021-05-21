@@ -63,7 +63,7 @@ Niffler uses major and minor versions to track its progress and significant upda
 
 # Niffler-0.5.1
 * Fixes to png-extraction.
- * Anonymize the file name.
- * Flexible hierarchy of png storage.
- * Troubleshoot instructions.
+*  Anonymize the file name.
+*  Flexible hierarchy of png storage.
+*  Troubleshoot instructions.
 
