@@ -61,9 +61,44 @@ Niffler uses major and minor versions to track its progress and significant upda
 # Niffler-0.5.0
 * Refactor png-extractor
 
-# Niffler-0.5.1
-* Fixes to png-extraction.
-* *  Anonymize the file name.
-* *  Flexible hierarchy of png storage.
-* *  Troubleshoot instructions.
+## Niffler-0.5.1
+* Anonymize the file name in png-extraction.
+* Enable flexible hierarchy for the storage of png-extraction.
+
+## Niffler-0.5.2
+* Ability to extract from the tag for meta-extraction.
+
+# Niffler-0.6.0
+* Enable private tag extraction for meta-extraction.
+
+## Niffler-0.6.1
+* Png-extraction with both 16 and 8 bit.
+
+## Niffler-0.6.2
+* An installation script for Niffler.
+
+## Niffler-0.6.3
+* Fixes real-time extraction with private tags for scanner utilization project.
+
+## Niffler-0.6.4
+* Cold-extraction with <EMPI>.
+
+## Niffler-0.6.5
+* Dicom-anonymization as an experimental module.
+* Sanity check for empty csv entries.
+
+## Niffler-0.6.6
+* DICOM Anonymization as the 5th module of Niffler (along with the existing modules: app-layer, cold-extraction, meta-extraction, and png-extraction).
+
+## Niffler-0.6.7
+* Fix some corner cases on image extraction module in parallel processing.
+
+## Niffler-0.6.8
+* Add call to process join and close to make sure pool is terminated in png-extraction
+
+# Niffler-0.7.0
+* Fix metadata extractor progress tracking.
+* Enhancements to png-extraction
+* Cold-extraction gets cli arguments.
+* Scanner utilization gets an Eaglescope dashboard
 
