@@ -81,7 +81,7 @@ Niffler uses major and minor versions to track its progress and significant upda
 * Fixes real-time extraction with private tags for scanner utilization project.
 
 ## Niffler-0.6.4
-* Cold-extraction with <EMPI>.
+* Cold-extraction with < EMPI>.
 
 ## Niffler-0.6.5
 * Dicom-anonymization as an experimental module.
