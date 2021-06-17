@@ -4,7 +4,7 @@ Niffler uses major and minor versions to track its progress and significant upda
 * Starts from 0.1.0 as this is a direct import from an existing [Sharmalab](https://github.com/sharmalab) private repository.
 * First Alpha Release as a public repository.
 * **meta-extraction** module for real-time DICOM receiver based on DCM4CHE storescp and pydicom.
-* **cold-exraction** module for on-demand DICOM receiver with <EMPI, Accession> or <Accession>
+* **cold-exraction** module for on-demand DICOM receiver with <EMPI, Accession> or < Accession >
 * **png-extraction** module based on pydicom to convert DICOM to PNG.
 * Scanner utilization scripts
 * Scanner clock-calibration scripts
