@@ -120,7 +120,7 @@ Niffler uses major and minor versions to track its progress and significant upda
 * On-demand extraction extended to include date-based extractions, <EMPI, date>
 
 # Niffler-0.1.0
-* Starts from 0.1.0 as this is a direct import from an existing [Sharmalab](https://github.com/sharmalab) private repository.
+* Starts from 0.1.0 (rather than 0.0.1) as this is a direct import from an existing [Sharmalab](https://github.com/sharmalab) private repository.
 * First Alpha Release as a public repository.
 * **meta-extraction** module for real-time DICOM receiver based on DCM4CHE storescp and pydicom.
 * **cold-exraction** module for on-demand DICOM receiver with <EMPI, Accession> or < Accession >
