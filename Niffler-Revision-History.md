@@ -1,15 +1,15 @@
-Niffler uses major and minor versions to track its progress and significant updates.
+Niffler uses major and minor versions to track its progress and significant updates. Pre-releases are released off of the dev branch. They are marked as α in the release notes. Other releases are stable releases off of the main branch.
 
 
-## Niffler-0.7.3
+## Niffler-0.7.3 α
 * Front-end for cold-extraction.
 
-## Niffler-0.7.2
+## Niffler-0.7.2 α
 * An experimental test framework.
 * An experimental rta-extraction module.
 * Bug-fixes to 0.7.1 png-extraction.
 
-## Niffler-0.7.1
+## Niffler-0.7.1 α
 * Front-end module with an experimental front-end for png-extraction.
 * An admin mode in the front-end to create accounts.
 
@@ -24,13 +24,13 @@ Niffler uses major and minor versions to track its progress and significant upda
 * Add call to process join and close to make sure pool is terminated in png-extraction.
 
 
-## Niffler-0.6.7
+## Niffler-0.6.7 α
 * Fix some corner cases on image extraction module in parallel processing.
 
-## Niffler-0.6.6
+## Niffler-0.6.6 α
 * DICOM Anonymization as the 5th module of Niffler (along with the existing modules: app-layer, cold-extraction, meta-extraction, and png-extraction).
 
-## Niffler-0.6.5
+## Niffler-0.6.5 α
 * Dicom-anonymization as an experimental module.
 * Sanity check for empty csv entries.
 
@@ -46,7 +46,7 @@ Niffler uses major and minor versions to track its progress and significant upda
 * An installation script for Niffler.
 
 
-## Niffler-0.6.1
+## Niffler-0.6.1 α
 * Png-extraction with both 16 and 8 bit.
 
 
@@ -71,9 +71,7 @@ Niffler uses major and minor versions to track its progress and significant upda
 * Make split into chunks in png-extraction a configurable parameter.
 
 
-
-
-## Niffler-0.4.7
+## Niffler-0.4.7 α
 * Optimizations to the png-extraction module.
 
 ## Niffler-0.4.6
@@ -89,7 +87,7 @@ Niffler uses major and minor versions to track its progress and significant upda
 ## Niffler-0.4.3
 * Refactor meta-extraction and png-extraction.
 
-## Niffler-0.4.2
+## Niffler-0.4.2 α
 * Distributed version of png-extraction with slurm and multiple local processes.
 * Remove hard-coded values from meta-extraction
 
@@ -116,10 +114,10 @@ Niffler uses major and minor versions to track its progress and significant upda
 * A night-only mode for on-demand extractions
 * Refactor cold-extraction module
 
-## Niffler-0.1.1
+## Niffler-0.1.1 α
 * On-demand extraction extended to include date-based extractions, <EMPI, date>
 
-# Niffler-0.1.0
+# Niffler-0.1.0 α
 * Starts from 0.1.0 (rather than 0.0.1) as this is a direct import from an existing [Sharmalab](https://github.com/sharmalab) private repository.
 * First Alpha Release as a public repository.
 * **meta-extraction** module for real-time DICOM receiver based on DCM4CHE storescp and pydicom.
