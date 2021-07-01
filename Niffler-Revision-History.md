@@ -102,3 +102,14 @@ Niffler uses major and minor versions to track its progress and significant upda
 * Cold-extraction gets cli arguments.
 * Scanner utilization gets an Eaglescope dashboard
 
+## Niffler-0.7.1
+* Front-end module with an experimental front-end for png-extraction.
+* An admin mode in the front-end to create accounts.
+
+## Niffler-0.7.2
+* An experimental test framework.
+* An experimental rta-extraction module.
+* Bug-fixes to 0.7.1 png-extraction.
+
+## Niffler-0.7.3
+* Front-end for cold-extraction.
