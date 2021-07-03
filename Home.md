@@ -1,3 +1,5 @@
+# History of Niffler
+
 Niffler uses major and minor versions to track its progress and significant updates. Pre-releases are typically released off of the dev branch. They are marked as α in the release notes. Other releases are stable releases and are typically released from the main branch.
 
 
