@@ -12,4 +12,8 @@ This is an early draft on a developer guidelines page.
 
 # Commits and pull requests
 
-* Please develop against the dev branch. New contributors are encouraged to submit pull requests, rather than directly committing even when you have committer access. Another developer can then review and merge your pull request.
+* Please develop against the [dev](https://github.com/Emory-HITI/Niffler/tree/dev) branch. New contributors are encouraged to submit pull requests, rather than directly committing even when you have committer access. Another developer can then review and merge your pull request.
+
+# Requests for Enhancement (RFE) and bugs
+
+* Please open an issue in the [bug tracker](https://github.com/Emory-HITI/Niffler/issues) if it is not already reported there.
