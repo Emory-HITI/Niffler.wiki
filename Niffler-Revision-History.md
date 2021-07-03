@@ -1,9 +1,15 @@
 Niffler uses major and minor versions to track its progress and significant updates. Pre-releases are typically released off of the dev branch. They are marked as α in the release notes. Other releases are stable releases and are typically released from the main branch.
 
 
+## Niffler-0.7.5
+
+* Refactor cold-extraction to eliminate code duplication.
+
+
 ## Niffler-0.7.4 α
 
 * Refactor meta-extraction module for the experimental test framework.
+* Refactor png-extraction to eliminate code duplication.
 
 
 ## Niffler-0.7.3 α
