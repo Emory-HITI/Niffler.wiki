@@ -4,7 +4,7 @@ Niffler uses major and minor versions to track its progress and significant upda
 
 # Niffler-0.8.0
 
-* Support on-demand extractions based on any 1, 2, or 3 DICOM keywords
+* Support on-demand extractions based on any 1, 2, or 3 DICOM keywords that support C-FIND and C-MOVE at study level.
 * Not backward-compatible with the previous versions of Niffler's cold-extraction.
 
 
