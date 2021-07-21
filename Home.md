@@ -5,8 +5,9 @@ Niffler uses major and minor versions to track its progress and significant upda
 ## Niffler-0.8.2
 
 * Front-end as a service
+* Support a CFIND-ONLY mode for cold-extraction for \<PatientID,StudyInstanceUID>, \<PatientID,AccessionNumber> extractions.
 
-## Niffler-0.8.1
+## Niffler-0.8.1 α
 
 * Support a CFIND-ONLY mode for cold-extraction PatientID-based extractions.
 
