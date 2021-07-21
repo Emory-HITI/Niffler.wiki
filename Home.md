@@ -2,9 +2,13 @@
 
 Niffler uses major and minor versions to track its progress and significant updates. Pre-releases are typically released off of the dev branch. They are marked as α in the release notes. Other releases are stable releases and are typically released from the main branch.
 
+## Niffler-0.8.2
+
+* Front-end as a service
+
 ## Niffler-0.8.1
 
-* Support a CFIND-only mode for cold-extraction.
+* Support a CFIND-ONLY mode for cold-extraction PatientID-based extractions.
 
 # Niffler-0.8.0
 
