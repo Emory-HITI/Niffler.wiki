@@ -2,6 +2,11 @@
 
 Niffler uses major and minor versions to track its progress and significant updates. Pre-releases are typically released off of the dev branch. They are marked as α in the release notes. Other releases are stable releases and are typically released from the main branch.
 
+## Niffler-0.8.3
+
+* RTA Extraction module
+* SUVPaR for scanner utilization visualization as a new module
+
 ## Niffler-0.8.2
 
 * Front-end as a service
