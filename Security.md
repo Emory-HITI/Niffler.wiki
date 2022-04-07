@@ -24,3 +24,7 @@ Our Niffler production deployment considers and implements the below security de
 ## Security Policies and Procedures
 
 ## Additional Requirements for ePHI Handling
+
+* All vendors’ employees who interact with systems containing ePHI, must receive Security Awareness training in accordance with HIPAA Security rule. All members of HITILab are required to complete the university’s 3 HIPAA modules in ELMS.
+
+* The vendor must maintain a record of the movements of hardware and electronic media containing ePHI, noting the person responsible for its movement. All records will be maintained. 
