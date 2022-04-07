@@ -21,6 +21,12 @@ Our Niffler production deployment considers and implements the below security de
 
 ## Information Security for Employees and Contractors
 
+* Procedures to remove operating system level access must be developed and followed when an employee leaves the vendor’s organization or is terminated. Managed by EHC Infrastructure
+
+* Procedures to remove application access level must be developed and followed when an employee leaves the vendor’s organization or is terminated. User account should be terminated in EHC LDAP when employee leaves
+
+* The vendor must have an information security awareness program and information security policies covering all vendor employees which should include items such as: Protecting customer data, Detecting and reporting suspicious activity, Safe web and email practices, Proper password management, and Locking unattended workstations.
+
 ## Security Policies and Procedures
 
 * An individual must be assigned responsibility for the development and implementation of security policies and procedures.  This individual must have an appropriate combination of information security knowledge, skill, and experience to effectively carry out the assigned responsibilities.
