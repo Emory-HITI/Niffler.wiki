@@ -1,6 +1,6 @@
 # Niffler Security Considerations
 
-Our Niffler production instance considers and implements the below security details, in terms of the vendors, infrastructures, and security protocols that it uses for its deployment. We advise similar production deployments of Niffler for the on-demand and real-time retrieval of DICOM images and clinical data to consider the same.
+Niffler on-demand and real-time DICOM extractions acquire DICOM images consisting of PHI. Therefore, several security measures must be enforced. Our Niffler production instance considers and implements the below security details, in terms of the vendors, infrastructures, and security protocols that it uses for its deployment. We advise similar production deployments of Niffler for the on-demand and real-time retrieval of DICOM images and clinical data to consider the same.
 
 
 ## Facility Security
@@ -10,6 +10,26 @@ Our Niffler production instance considers and implements the below security deta
 ## Hardware Management
 
 ## Operating System Management and Security
+
+* Operating systems used on the vendor systems must be currently supported versions, for which the author is actively supplying security updates.  If addressing a security issue requires an upgrade to a new version, then the upgrade must be without charge to the customer. Lives in NDB Datacenter.
+
+* All security updates for operating system layer (operating systems, device drivers, etc.) must be kept current. Lives in NDB Datacenter.
+
+* All operating system default vendor accounts, privileges and passwords must be deleted or changed. Lives in NDB Datacenter.
+
+* Userids and Passwords for system access must: Be unique for every employee and not shared or generic, and Be 8 or more characters in length, (and require the use of at least 1 number and 1 special character, when technically feasible), and Expire every 180 days, and Not be re-usable for 10 cycles. Passwords meet the currently published Emory policy.
+
+* Access to the system to perform remote administration, must be restricted to approved users and point of origin, and use industry standard encryption for both authentication and the session. This is achived internally in the system.
+
+* Security software must prevent unauthorized personnel from deleting, changing, or adding system or application software to the vendor systems, for both user privileges, and file and directory permissions. Limited to Infrastructure admins and EUV RTA admins.
+
+* Vendor systems must automatically lock or logoff active console sessions after a period of inactivity of no more than 15 minutes. Automatic logout set at 15 minutes.
+
+* Change management procedures must be in place and followed. Internal change management process developed with guidance from Emory Healthcare IS.
+
+* Vendor systems must have security logging enabled which Records successful and failed: Authentications, User management actions (e.g. user creation, password changes), Access control changes (e.g. group membership changes, permissions changes to critical system and application components), Attempts to access sensitive data, Security event logs must include at least the following pieces of information, User identification, Date and time of event, Indication of success or failure, Origin of event, and Identity of affected resource.
+
+* All Security event logs must be: Analyzed, correlated, and evaluated daily, and Archived and stored securely off site for no less than 60 days.
 
 ## Application Management and Security
 
