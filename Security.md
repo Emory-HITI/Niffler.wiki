@@ -13,6 +13,16 @@ Our Niffler production instance considers and implements the below security deta
 
 ## Application Management and Security
 
+* All software used on the vendor systems must be currently supported versions, for which the author is actively supplying security updates.  If addressing a security issue requires an upgrade to a new version, then the upgrade must be without charge to the customer.
+
+* All security updates for the application layer (databases, application, etc.) must be kept current.
+
+* All application default vendor accounts, privileges and passwords must be deleted or changed.
+
+* Userids and Passwords for application access must: Be unique for every employee and not shared or generic, and Be 8 or more characters in length, (and require the use of at least 1 number and 1 special character, when technically feasible), and Expire every 180 days, and Not be re-usable for 10 cycles. All accounts used for actually accessing the servers are unique; Password complexity requirements are enforced by Emory policy.
+
+* Change management procedures must be in place and followed. If an update/major change to server is required, all primary stakeholders will be informed and a specific date/time set for the upgrade to take place.
+
 ## Application Development
 
 * Vendor must follow a documented Secure Software Development Life Cycle.
