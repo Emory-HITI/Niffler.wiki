@@ -1,6 +1,6 @@
 # Niffler Security Considerations
 
-Our Niffler production deployment considers and implements the below security details. We advise similar production deployments of Niffler for the on-demand and real-time retrieval of DICOM images and clinical data to consider the same.
+Our Niffler production instance considers and implements the below security details, in terms of the vendors, infrastructures, and security protocols that it uses for its deployment. We advise similar production deployments of Niffler for the on-demand and real-time retrieval of DICOM images and clinical data to consider the same.
 
 
 ## Facility Security
@@ -15,9 +15,47 @@ Our Niffler production deployment considers and implements the below security de
 
 ## Application Development
 
+* Vendor must follow a documented Secure Software Development Life Cycle.
+
+* Vendor must ensure that security reviews are included throughout the Software Development Life Cycle.
+
+* Vendor will take actions necessary to protect information against reasonably anticipated threats and to limit the likelihood that vulnerabilities in vendor’s products are exposed.
+
+* Vendor must assign explicit responsibility for overall security of vendor products during development, management, and operation of the products.
+
+* All members of the developer team must be trained in secure programming techniques.
+
+* Vendor must conduct an analysis of their products to identify common programming errors and mitigate any errors identified.  At a minimum this analysis must address all common vulnerabilities identified in the current OWASP Top 10 application vulnerabilities and the CWE/SANS Top 25 Most Dangerous programming Errors.
+
+* Vendor must conduct periodic risk assessments to determine and prioritize risks, enumerate vulnerabilities, and understand the impact that attacks might have on vendor’s products and ensure that vendor products meet applicable contractual obligations, regulatory mandates and security best practices and standards.  
+
+* Vendor shall share with customer all security-relevant information regarding the vulnerabilities, risks and threats to vendor products immediately and completely upon identification.
+
+* The Vendor shall use a source code control system that authenticates and logs the team member associated with all changes to the software baseline and all related configuration and build files.
+
+* The Vendor shall use a build process that reliably builds a complete distribution from source. This process shall include a method for verifying the integrity of the software delivered to Client.
+
+* The Vendor shall engage external security experts to conduct penetration tests of Vendor products at least annually.  The penetration testing methodology will, at a minimum, address all vulnerabilities identified in the current OWASP Top 10 Application Vulnerabilities and the CWE/SANS Top 25 Most Dangerous Programming errors.  Penetration tests shall also include a security review of the portions of code that are most relevant to the security of Vendor’s product (such as authentication, authorization, and session management modules).
+
+* Post production, the Vendor shall perform quarterly security scans/tests with the most current signature files. Rely on EHC to do security scans
+
+* Vulnerabilities identified via penetration testing, code review, quarterly vulnerability scans, or other means shall be reviewed by the Vendor in a timely manner.  Identified vulnerabilities that represent a significant risk to the confidentiality or integrity of customer data shall be corrected by the vendor as soon as possible.  Vendor shall make reasonable efforts commensurate with the level of risk as determined by the Vendor to correct lesser vulnerabilities within a reasonable time, not to exceed 60 days. 
+
+* The Vendor shall maintain written documentation of the results of the scans/tests along with mitigation plans for identified vulnerabilities for at least 1 year following the complete mitigation of the vulnerabilities.  The vendor shall make mitigation plans available to customer upon request.  
+
+* The Vendor shall provide notification of patches and updates affecting security immediately upon availability as identified in the patch management process throughout the software lifecycle.
+
+* The Vendor shall apply, test, and validate the appropriate patches and updates and/or workarounds on a test version of the application before distribution. 
+
+* The Vendor shall track all security issues uncovered during the entire software lifecycle, whether a requirements, design, implementation, testing, deployment, or operational issue. The risk associated with each security issue shall be evaluated, documented, and reported to Customer as soon as possible after discovery.
+
+* The Vendor shall resolve all security issues that are identified before delivery. Security issues discovered after delivery shall be handled in the same manner as other bugs and issues as specified in this Agreement. We will address risks as they are discovered, whether through mitigation or acceptance.
+
+* After acceptance, if security issues are discovered or reasonably suspected, Vendor shall assist Customer in performing an investigation to determine the nature of the issue. 
+
 ## Backup and Disaster Recovery
 
-* The vendor must employ a backup process that provides protection from hardware failure, data corruption or environmental disaster.  Recovery from hardware failure or data corruption should take no more than one business day from the detection of the failure or corruption and should result in the loss of no more than one day of data.  Recovery from a site-wide disaster should take no more than five business days and result in the loss of no more than three days of data. VM and DB are backed up by EHC Infrastructure
+* The vendor must employ a backup process that provides protection from hardware failure, data corruption or environmental disaster.  Recovery from hardware failure or data corruption should take no more than one business day from the detection of the failure or corruption and should result in the loss of no more than one day of data.  Recovery from a site-wide disaster should take no more than five business days and result in the loss of no more than three days of data. VM and DB are backed up by EHC Infrastructure.
 
 * An off-site backup of all customer data and essential operational data must be regularly maintained to recover from site-wide disaster. VM and DB are backed up by EHC Infrastructure.
 
