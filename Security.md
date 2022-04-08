@@ -7,7 +7,18 @@ Niffler on-demand and real-time DICOM extractions acquire DICOM images consistin
 
 ## Network Security
 
+* Network and Computer systems must be protected by industry-standard firewalls (e.g. Checkpoint, Juniper) configured to “Deny All” inbound connections, except those that are explicitly allowed. Lives in NDB Datacenter.
+
+* The firewall application and operating systems software updates must be kept current. OS and DB security patches managed by EHC Infrastructure.
+
+
 ## Hardware Management
+
+* Hardware must include appropriate levels of internal redundancy (RAID, multiple power supplies, etc) based on the required service availability and high availability architecture. The hardware lives in NDB Datacenter.
+
+* All hardware default vendor accounts, privileges and passwords must be deleted or changed.
+
+* All security updates for firmware must be kept current.
 
 ## Operating System Management and Security
 
