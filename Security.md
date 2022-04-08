@@ -5,6 +5,16 @@ Niffler on-demand and real-time DICOM extractions acquire DICOM images consistin
 
 ## Facility Security
 
+* The facility is in an NDB Datacenter. The facilities housing the vendor's services and the customer data must be have appropriate physical barriers (fences, walls, locked doors, gates, etc) to prevent unauthorized physical access to systems storing or processing customer data or services.
+
+*  Access to the datacenter floor must be restricted using a mechanism that logs physical access by individuals (card swipe, proximity badges, biometrics, etc).
+
+* Access to the datacenter floor must be monitored with video surveillance, maintaining video records for at least 30 days.
+
+* The facilities housing the vendor's services and the customer data must have a temperature and humidity controlled environment, and have an appropriate fire suppression system.
+
+* Data storage devices (hard drives, USB flash drives, CD’s,  tapes, etc.) containing customer data must be purged of all data before being discarded or repurposed by using any one of the following methods: DoD level formatting, cryptographic wiping, degaussing, or physical destruction.
+
 ## Network Security
 
 * Network and Computer systems must be protected by industry-standard firewalls (e.g. Checkpoint, Juniper) configured to “Deny All” inbound connections, except those that are explicitly allowed. Lives in NDB Datacenter.
