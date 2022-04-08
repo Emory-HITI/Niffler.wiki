@@ -2,6 +2,13 @@
 
 Niffler uses major and minor versions to track its progress and significant updates. Pre-releases are typically released off of the dev branch. They are marked as α in the release notes. Other releases are stable releases and are typically released from the main branch.
 
+
+## Niffler-0.8.7 α
+
+* Png-extraction bug fix release.
+
+* Fixes GitHub CI workflows.
+
 ## Niffler-0.8.6 α
 
 * Extract only certain headers listed in a featureset.txt for png-extraction.
