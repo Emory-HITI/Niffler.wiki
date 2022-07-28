@@ -2,6 +2,22 @@
 
 Niffler uses major and minor versions to track its progress and significant updates. Pre-releases are typically released off of the dev branch. They are marked as α in the release notes. Other releases are stable releases and are typically released from the main branch.
 
+# Niffler-0.9.0
+
+* NextFlow-based workflows module.
+
+* Statistics in the Suvpar module.
+
+
+## Niffler-0.8.9 α
+
+* First complete Suvpar module.
+
+
+## Niffler-0.8.8 α
+
+* Refactor png-extraction module.
+
 
 ## Niffler-0.8.7 α
 
